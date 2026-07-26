@@ -15,31 +15,3 @@ Building this project provided hands-on experience in production-grade AI engine
 * **Environment Security & Best Practices:** Enforced strict secret management using `python-dotenv` and isolated environment dependencies with minimal, unpinned production footprints (`requirements.txt`).
 * **Cost Efficiency & Performance:** Optimized latency and API usage by leveraging Google's `gemini-2.5-flash` model for high-throughput, low-cost execution.
 
----
-
-##  Architecture & Workflow
-
-              ┌──────────────────────┐
-              │    User Input Topic  │
-              └──────────┬───────────┘
-                         │
-                         ▼
- ┌─────────────────────────────────────────────────┐
- │  Researcher Agent                             │
- │ - Ingests topic and extracts key domains        │
- │ - Generates foundational research data          │
- └───────────────────────┬─────────────────────────┘
-                         │
-                         ▼
- ┌─────────────────────────────────────────────────┐
- │  Analyst Agent                                │
- │ - Synthesizes raw research insights             │
- │ - Constructs a structured outline & hierarchy   │
- └───────────────────────┬─────────────────────────┘
-                         │
-                         ▼
- ┌─────────────────────────────────────────────────┐
- │  Writer Agent                                  │
- │ - Transforms outline into long-form content     │
- │ - Outputs publication-ready Markdown            │
- └─────────────────────────────────────────────────┘
